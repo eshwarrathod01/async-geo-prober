@@ -1,0 +1,58 @@
+# Docker Compose configuration for Async Geo Prober
+# Useful for local development and testing
+
+version: '3.9'
+
+services:
+  # Main API service
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: geoprober-api
+    ports:
+      - "8000:8000"
+    volumes:
+      # Mount results directory for persistence
+      - ./results:/app/results
+      # Mount config for dynamic configuration updates
+      - ./config:/app/config:ro
+      # Mount data directory
+      - ./data:/app/data:ro
+    environment:
+      - GEOPROBER_DEBUG=false
+      - GEOPROBER_DEFAULT_TIMEOUT_MS=5000
+      - GEOPROBER_DEFAULT_RETRY_COUNT=3
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 5s
+    restart: unless-stopped
+    networks:
+      - geoprober-network
+
+  # Optional: Redis for caching (production enhancement)
+  # redis:
+  #   image: redis:7-alpine
+  #   container_name: geoprober-redis
+  #   ports:
+  #     - "6379:6379"
+  #   volumes:
+  #     - redis-data:/data
+  #   healthcheck:
+  #     test: ["CMD", "redis-cli", "ping"]
+  #     interval: 10s
+  #     timeout: 5s
+  #     retries: 3
+  #   restart: unless-stopped
+  #   networks:
+  #     - geoprober-network
+
+networks:
+  geoprober-network:
+    driver: bridge
+
+# volumes:
+#   redis-data:

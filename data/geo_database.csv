@@ -1,0 +1,12 @@
+ip_prefix,city,country,latitude,longitude,asn,isp
+8.8.8.0/24,Mountain View,US,37.386,-122.084,15169,Google LLC
+1.1.1.0/24,San Francisco,US,37.7749,-122.4194,13335,Cloudflare Inc
+208.67.222.0/24,San Francisco,US,37.7749,-122.4194,36692,OpenDNS LLC
+9.9.9.0/24,Zurich,CH,47.3769,8.5417,19281,Quad9
+185.228.168.0/24,Amsterdam,NL,52.3702,4.8952,60068,Datacamp Limited
+76.76.19.0/24,Reston,US,38.9586,-77.3570,4436,AS4436
+223.5.5.0/24,Hangzhou,CN,30.2741,120.1551,37963,Alibaba Cloud
+156.154.70.0/24,Newark,US,40.7357,-74.1724,7786,Neustar Inc
+192.168.0.0/16,Private,XX,0.0,0.0,0,Private Network
+10.0.0.0/8,Private,XX,0.0,0.0,0,Private Network
+172.16.0.0/12,Private,XX,0.0,0.0,0,Private Network

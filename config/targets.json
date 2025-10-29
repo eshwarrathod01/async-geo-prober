@@ -1,0 +1,50 @@
+{
+  "targets": [
+    {
+      "ip": "8.8.8.8",
+      "description": "Google DNS - US West",
+      "region": "us-west"
+    },
+    {
+      "ip": "1.1.1.1",
+      "description": "Cloudflare DNS - US",
+      "region": "us"
+    },
+    {
+      "ip": "208.67.222.222",
+      "description": "OpenDNS - US East",
+      "region": "us-east"
+    },
+    {
+      "ip": "9.9.9.9",
+      "description": "Quad9 DNS - Switzerland",
+      "region": "eu-central"
+    },
+    {
+      "ip": "185.228.168.9",
+      "description": "CleanBrowsing DNS - Europe",
+      "region": "eu"
+    },
+    {
+      "ip": "76.76.19.19",
+      "description": "Alternate DNS - US",
+      "region": "us"
+    },
+    {
+      "ip": "223.5.5.5",
+      "description": "Alibaba DNS - China",
+      "region": "ap-east"
+    },
+    {
+      "ip": "156.154.70.1",
+      "description": "Neustar DNS - US",
+      "region": "us"
+    }
+  ],
+  "probe_config": {
+    "timeout_ms": 5000,
+    "retry_count": 3,
+    "concurrent_probes": 50,
+    "probe_interval_sec": 60
+  }
+}
