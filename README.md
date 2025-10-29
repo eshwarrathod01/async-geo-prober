@@ -587,10 +587,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-**Author**: Netflix Network Engineer  
+**Author**: Eshwar Kiran
 **Project**: Portfolio demonstration for Open Connect GNI  
-**LinkedIn**: [Your LinkedIn Profile]  
-**Email**: engineer@netflix.com
+**LinkedIn**: https://www.linkedin.com/in/eshwar-k-353429141?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app
+**Email**: r.eshwarkiran@gmail.com
 
 ---
 
